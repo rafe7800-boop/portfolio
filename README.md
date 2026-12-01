@@ -1,6 +1,6 @@
 # DIU Student Assistant (static demo)
 
-Pure HTML + CSS + Vanilla JS. No Python, no database. Data is kept in the browser's localStorage.
+Pure HTML + CSS + Vanilla JS. No Python, no database. Data is kept in the browser's localStorage. 
 
 ## Files
 - index.html  - page shell
